@@ -1,0 +1,12 @@
+node_modules/
+*.zip
+*.pem
+.env
+.DS_Store
+.env.*
+!.env.example
+*.crx
+*.log
+coverage/
+Thumbs.db
+desktop.ini

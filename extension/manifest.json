@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "Assistente de Triagem de Phishing",
+  "version": "0.2.0",
+  "description": "Analisa, sob demanda, um link ou trecho selecionado e explica os sinais de phishing.",
+  "permissions": [
+    "contextMenus",
+    "activeTab",
+    "scripting",
+    "storage"
+  ],
+  "host_permissions": [
+    "https://api.anthropic.com/*",
+    "https://www.virustotal.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_title": "Assistente de Triagem de Phishing — configurações"
+  },
+  "options_page": "ui/options.html",
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'none'; base-uri 'none'; connect-src https://api.anthropic.com https://www.virustotal.com"
+  }
+}

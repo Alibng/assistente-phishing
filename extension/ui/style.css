@@ -1,0 +1,12 @@
+body { font: 14px/1.5 system-ui, sans-serif; margin: 0; padding: 16px 20px; color: #1f2328; max-width: 640px; }
+h1 { font-size: 18px; margin: 0 0 12px; }
+h2 { font-size: 15px; margin: 20px 0 8px; }
+.veredito { font-size: 17px; font-weight: 600; padding: 10px 12px; border-radius: 6px; margin-bottom: 12px; }
+.nenhum_sinal { background: #e6f4ea; } .indeterminado { background: #eef0f3; }
+.suspeito { background: #fff4d6; } .malicioso { background: #fde2e1; }
+.aviso { background: #fff4d6; padding: 8px 10px; border-radius: 6px; margin: 8px 0; }
+.meta { color: #59636e; font-size: 12px; }
+label { display: block; margin: 10px 0 4px; }
+input[type=password], select { width: 100%; padding: 6px; box-sizing: border-box; }
+button { margin: 10px 8px 0 0; padding: 6px 12px; cursor: pointer; }
+#status { margin-top: 10px; }

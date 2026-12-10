@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <title>Assistente de Triagem de Phishing — configurações</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Assistente de Triagem de Phishing</h1>
+
+  <h2>Antes de usar</h2>
+  <ul>
+    <li>A extensão só analisa o que você seleciona ou o link em que você clica. Ela não monitora a navegação.</li>
+    <li>O texto analisado, com e-mails, telefones, CPF e CNPJ mascarados, é enviado à Anthropic usando a <strong>sua</strong> chave. Ele pode conter dados de terceiros: analise apenas o necessário.</li>
+    <li>Crie uma chave exclusiva em platform.claude.com, num workspace com limite de gasto.</li>
+    <li>Com a chave do VirusTotal (opcional), o agente consulta a reputação das URLs, sem parâmetros. O VirusTotal informa que o que é consultado passa a constar na base dele.</li>
+    <li>As chaves ficam no armazenamento local do navegador, que não é criptografado. Não use em computador compartilhado.</li>
+    <li>O resultado é uma triagem de apoio, não uma garantia de segurança.</li>
+  </ul>
+  <label><input type="checkbox" id="consentimento"> Li e entendi.</label>
+
+  <h2>Provedor: Anthropic</h2>
+  <label for="chave">Chave de API <span id="chaveAtual" class="meta"></span></label>
+  <input type="password" id="chave" autocomplete="off" placeholder="sk-ant-…">
+  <label for="modelo">Modelo</label>
+  <select id="modelo"></select>
+
+  <button id="testar">Testar chave</button>
+  <button id="remover">Remover chave</button>
+
+  <h2>Reputação: VirusTotal (opcional)</h2>
+  <p class="meta">Chave gratuita em virustotal.com (API pública: 4 consultas/min, 500/dia, uso não comercial).</p>
+  <label for="chaveVT">Chave de API <span id="chaveVTAtual" class="meta"></span></label>
+  <input type="password" id="chaveVT" autocomplete="off">
+  <button id="testarVT">Testar chave</button>
+  <button id="removerVT">Remover chave</button>
+
+  <h2>Salvar</h2>
+  <button id="salvar">Salvar configurações</button>
+  <div id="status" class="meta"></div>
+
+  <script type="module" src="options.js"></script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+{
+  "name": "assistente-triagem-phishing",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "description": "Extensão Chrome/Edge (MV3) de triagem de phishing com LLM. Testes do núcleo em Node.",
+  "scripts": {
+    "test": "node --test tests/*.test.js"
+  }
+}
